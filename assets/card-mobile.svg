@@ -24,7 +24,7 @@ text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberatio
 <g class="in" style="animation-delay:1.22s"><text x="20" y="188" fill="#56d98a" font-weight="600">Host</text><text x="136" y="188" fill="#d9f7e3">feskolech.com<tspan dx="7.8" fill="#8dff9e">● online</tspan></text></g>
 <g class="in" style="animation-delay:1.33s"><text x="20" y="213" fill="#56d98a" font-weight="600">Repos</text><text x="136" y="213" fill="#d9f7e3">7 public</text></g>
 <g class="in" style="animation-delay:1.44s"><text x="20" y="238" fill="#56d98a" font-weight="600">Motto</text><text x="136" y="238" fill="#d9f7e3">automate it before 3 am</text></g>
-<g class="in" style="animation-delay:1.55s"><text x="20" y="263" fill="#56d98a" font-weight="600">Latest release</text><text x="136" y="263" fill="#d9f7e3">curlpeek v0.2.0</text></g>
+<g class="in" style="animation-delay:1.55s"><text x="20" y="263" fill="#56d98a" font-weight="600">Latest release</text><text x="136" y="263" fill="#d9f7e3">YAnimeTV v0.4.0</text></g>
 <g class="in" style="animation-delay:1.77s"><rect x="20" y="284" width="26" height="14" fill="#14402c"/><rect x="46" y="284" width="26" height="14" fill="#1d5c3f"/><rect x="72" y="284" width="26" height="14" fill="#267a50"/><rect x="98" y="284" width="26" height="14" fill="#2b9a5c"/><rect x="124" y="284" width="26" height="14" fill="#3fba74"/><rect x="150" y="284" width="26" height="14" fill="#56d98a"/><rect x="176" y="284" width="26" height="14" fill="#8dedaa"/><rect x="202" y="284" width="26" height="14" fill="#d9f7e3"/></g>
 <g class="in" style="animation-delay:1.88s"><text x="20" y="338" fill="#8dff9e" textLength="7.8">$</text><rect class="blink" x="35.6" y="327" width="7.8" height="15" fill="#d9f7e3"/></g>
 </svg>
